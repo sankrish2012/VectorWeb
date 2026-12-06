@@ -2,7 +2,9 @@
   'use strict';
   document.documentElement.classList.remove('no-js');
 
-  var CONTACT_EMAIL = 'sankrish2012@gmail.com';
+  // Enquiries from the quote form are addressed to this inbox.
+  // Keep in sync with the email shown in index.html (contact section, footer, structured data).
+  var CONTACT_EMAIL = 'info@vectorhvac.co.uk';
 
   // ---- Mobile navigation ----
   var toggle = document.querySelector('.nav-toggle');
@@ -113,7 +115,8 @@
       '&body=' + encodeURIComponent(body);
 
     note.classList.remove('error');
-    note.textContent = 'Thanks! Your email app should open with the details filled in. Prefer to talk? Call 07448 520860.';
+    // Company phone number: keep in sync with the tel: links and numbers in index.html.
+    note.textContent = 'Thanks! Your email app should open with the details filled in. Prefer to talk? Call 078234 24799.';
   });
 
   // ---- Footer year ----
