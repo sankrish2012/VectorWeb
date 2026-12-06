@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 185 137" role="img" aria-label="Vector logo">
+  <!--
+    Geometry (t = y - 3, k = 0.538): every edge runs at slope +k or -k.
+    Right arm = band between two parallel lines:
+      outer edge x = 184 - k*t  (triangle, diamond and bottom of the left arm)
+      inner edge x = 130 - k*t  (triangle top-left vertex + diamond top & left vertices)
+    Gaps (8px, parallel to the left arm):
+      navy edge x = 58 + k*t  | diamond lower-left x = 66 + k*t
+      diamond upper-right x = 122 + k*t | triangle left x = 130 + k*t
+  -->
+  <defs>
+    <linearGradient id="vl-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22569f"/>
+      <stop offset="1" stop-color="#0e80bf"/>
+    </linearGradient>
+    <linearGradient id="vl-navy" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e3c6e"/>
+      <stop offset="1" stop-color="#0e3262"/>
+    </linearGradient>
+    <!-- diamond: dark blue (left-arm side) blending smoothly into light blue (triangle side) -->
+    <linearGradient id="vl-diamond" gradientUnits="userSpaceOnUse" x1="103.8" y1="73.2" x2="147.2" y2="49.9">
+      <stop offset="0" stop-color="#3f6fb2"/>
+      <stop offset=".25" stop-color="#3f6fb2"/>
+      <stop offset=".75" stop-color="#5db8ec"/>
+      <stop offset="1" stop-color="#5db8ec"/>
+    </linearGradient>
+  </defs>
+  <!-- left arm: blue face + navy shadow face (navy's bottom edge sits on the outer V line) -->
+  <path d="M0 3h35l72 131H70z" fill="url(#vl-left)"/>
+  <path d="M35 3h23l63 117.1-7.5 13.9H107z" fill="url(#vl-navy)"/>
+  <!-- diamond -->
+  <path d="M126 10.43L153 60.62 125 112.67 98 62.48z" fill="url(#vl-diamond)"/>
+  <!-- accent triangle -->
+  <path d="M130 3h54l-27 50.19z" fill="#ea442a"/>
+</svg>
